@@ -3,6 +3,7 @@ import "./App.css";
 import ico_webpage from "./assets/ico_webpage.png";
 import mockupAiagent from "./assets/mockup_aiagent.png";
 import mockupPhotomamire from "./assets/mockup_photomamire.png";
+import mockupCorekaraweb from "./assets/mockup_corekaraweb.png";
 import mockupPortfolio from "./assets/mockup_portfolio.png";
 import ojisanai_eyecatch from "./assets/ojisanai_eyecatch.jpg";
 import profile from "./assets/profile.jpg";
@@ -86,7 +87,7 @@ function App() {
                   <br />
                   現場の課題抽出から設計・開発・公開・運用、そして集客まで、一気通貫で担えるのが強みです。
                   <br />
-                  <span className="sub">※ 本サイトは2027年3月時点の完成形を想定して制作しています（2026年11月現在制作中）</span>
+                  <span className="sub">※ 本サイトは2027年3月時点の完成形を想定して制作しています（2026年12月現在制作中）</span>
                 </p>
               </div>
             </div>
@@ -310,6 +311,86 @@ function App() {
                     </div>
                   </DetailAccordion>
                 </div>
+                <div className="item wow animated fadeInUp">
+                  <div className="contents">
+                    <div className="img">
+                      <a href="https://corekara-web.net/" target="_blank">
+                        <img src={mockupCorekaraweb} alt="" />
+                      </a>
+                    </div>
+                    <div className="txt">
+                      <h2>WordPressオリジナルサイト『コレカラウェブ』</h2>
+                      <p>フリーランスのクリエイターとして営業用に活用しているWebサイトです。オリジナルテーマとして開発し、マルチデバイスでの閲覧を前提としたUIと、管理画面上からの更新のしやすさを考慮しながら開発しました。</p>
+                      <div className="tags">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>Sass</span>
+                        <span>JavaScript</span>
+                        <span>WordPress</span>
+                        <span>PHP</span>
+                        <span>MariaDB</span>
+                        <span>Git</span>
+                        <span>GitHub</span>
+                        <span>エックスサーバー</span>
+                      </div>
+                      <div className="btn-area">
+                        <div className="github btn">
+                          <a href="https://github.com/corekaraweb/corekaraweb_wp" target="_blank">
+                            GitHubを見る
+                          </a>
+                        </div>
+                        <div className="viewsite btn">
+                          <a href="https://corekara-web.net/" target="_blank">
+                            サイトを見る
+                          </a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <DetailAccordion>
+                    <div className="detail-block-inner">
+                      <div className="left">
+                        <table>
+                          <tbody>
+                            <tr>
+                              <th>フロントエンド</th>
+                              <td>HTML5・CSS3・Sass・JavaScript</td>
+                            </tr>
+                            <tr>
+                              <th>バックエンド</th>
+                              <td>PHP8.3.37</td>
+                            </tr>
+                            <tr>
+                              <th>データベース</th>
+                              <td>MariaDB 10.5.x</td>
+                            </tr>
+                            <tr>
+                              <th>インフラ</th>
+                              <td>エックスサーバー（スタンダード）</td>
+                            </tr>
+                            <tr>
+                              <th>開発ツール</th>
+                              <td>Cursor Pro・Git・GitHub</td>
+                            </tr>
+                            <tr>
+                              <th>生成AI活用</th>
+                              <td>Gemini 3.5 Flash・Claude Fable5・ChatGPT 5.6-Sol</td>
+                            </tr>
+                            <tr>
+                              <th>制作期間</th>
+                              <td>2か月</td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </div>
+                      <div className="right">
+                        <h3>工夫したところ</h3>
+                        <p>2016年に公開してから、事業内容に合わせてWebサイト全体のリニューアルを続けてきたWebサイトです。当サイト専用のWordPressテーマを開発し、公開から運用まで10年近く続けています。トップページはファーストビューとナビゲーションのみコンテンツとして実装し、サイドバーを模したフッタリンクから各ページへ遷移できるようにしています。メインのコンテンツはテキストですが、生成AIで制作したシンボルアイコンもサービス内容やスキルの紹介コンテンツで活用しています。制作実績はカスタム投稿タイプです。管理画面上からのモックアップ画像やテキストコンテンツの更新を容易にしています。営業用サイトですが押し売り感を出しすぎないようにすることを心掛けて制作しました。</p>
+                      </div>
+                    </div>
+                  </DetailAccordion>
+                </div>
+
                 <div className="item wow animated fadeInUp">
                   <div className="contents">
                     <div className="img">
