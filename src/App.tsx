@@ -275,7 +275,7 @@ function App() {
                             </tr>
                             <tr>
                               <th>バックエンド</th>
-                              <td>PHP8.4.28</td>
+                              <td>PHP</td>
                             </tr>
                             <tr>
                               <th>データベース</th>
@@ -358,11 +358,11 @@ function App() {
                             </tr>
                             <tr>
                               <th>バックエンド</th>
-                              <td>PHP8.3.37</td>
+                              <td>PHP</td>
                             </tr>
                             <tr>
                               <th>データベース</th>
-                              <td>MariaDB 10.5.x</td>
+                              <td>MariaDB</td>
                             </tr>
                             <tr>
                               <th>インフラ</th>
@@ -394,7 +394,7 @@ function App() {
                 <div className="item wow animated fadeInUp">
                   <div className="contents">
                     <div className="img">
-                      <a href="https://photo-mamire.jp/" target="_blank">
+                      <a href="https://photo-mamire.corekara-web.net/" target="_blank">
                         <img src={mockupPhotomamire} alt="" />
                       </a>
                     </div>
@@ -420,7 +420,7 @@ function App() {
                           </a>
                         </div>
                         <div className="viewsite btn">
-                          <a href="https://photo-mamire.jp/" target="_blank">
+                          <a href="https://photo-mamire.corekara-web.net/" target="_blank">
                             サイトを見る
                           </a>
                         </div>
@@ -438,11 +438,11 @@ function App() {
                             </tr>
                             <tr>
                               <th>バックエンド</th>
-                              <td>PHP8.3.37</td>
+                              <td>PHP</td>
                             </tr>
                             <tr>
                               <th>データベース</th>
-                              <td>MariaDB 10.5.x</td>
+                              <td>MariaDB</td>
                             </tr>
                             <tr>
                               <th>インフラ</th>
@@ -628,7 +628,7 @@ function App() {
                 <div className="item wow animated fadeInUp">
                   <div className="contents">
                     <div className="img">
-                      <a href="https://oreflix.hideki-murakami.pro" target="_blank">
+                      <a href="https://oreflix.corekara-web.net/" target="_blank">
                         <img src={mockupAiagent} alt="" />
                       </a>
                     </div>
@@ -642,8 +642,7 @@ function App() {
                         <span>JavaScript</span>
                         <span>Git</span>
                         <span>GitHub</span>
-                        <span>Claude Code</span>
-                        <span>さくらのVPS</span>
+                        <span>エックスサーバー</span>
                       </div>
                       <div className="btn-area">
                         <div className="github btn">
@@ -652,7 +651,7 @@ function App() {
                           </a>
                         </div>
                         <div className="viewsite btn">
-                          <a href="https://oreflix.hideki-murakami.pro/" target="_blank">
+                          <a href="https://oreflix.corekara-web.net/" target="_blank">
                             サイトを見る
                           </a>
                         </div>
@@ -670,7 +669,7 @@ function App() {
                             </tr>
                             <tr>
                               <th>バックエンド</th>
-                              <td>PHP8.4.28</td>
+                              <td>PHP</td>
                             </tr>
                             <tr>
                               <th>データベース</th>
@@ -678,11 +677,7 @@ function App() {
                             </tr>
                             <tr>
                               <th>インフラ</th>
-                              <td>
-                                さくらのVPS
-                                <br />
-                                （Rocky Linux 8 / Nginx / メモリ 2GB / SSD 200GB）
-                              </td>
+                              <td>エックスサーバー（スタンダード）</td>
                             </tr>
                             <tr>
                               <th>開発ツール</th>
@@ -1160,7 +1155,7 @@ function App() {
                   <div className="txt-inner">
                     <strong>～キラキラしていないAI活用術～</strong>
                     <h3 className="title">
-                      <a href="https://ojisan-ai.jp" target="_blank">
+                      <a href="https://ojisan-ai.corekara-web.net/" target="_blank">
                         『おじさんAI』
                       </a>{" "}
                       を運営しています。
