@@ -21,7 +21,7 @@
 }
 @font-face {
   font-family: "Noto Sans JP";
-  src: url("../font/NotoSansJP-VariableFont_wght.ttf") format("truetype");
+  src: url("../font/NotoSansJP-VariableFont_wght.subset.woff2") format("woff2");
   font-weight: 100 900;
   font-style: normal;
   font-display: swap;
