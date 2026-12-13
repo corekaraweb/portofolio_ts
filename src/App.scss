@@ -28,7 +28,7 @@ $pcPadding: 180px 40px 100px;
 $spPadding: 50px 20px;
 
 @mixin badge($br: 9999px, $fz: $topBadgeFontSize, $bgcolor: $topBadgeBg, $bdcolor: $topBadgeBg) {
-  font-family: "Space Grotesk", sans-serif;
+  font-family: 'Space Grotesk', sans-serif;
   display: inline-block;
   border-width: 2px;
   border-style: solid;
@@ -63,22 +63,22 @@ $spPadding: 50px 20px;
   }
 }
 @font-face {
-  font-family: "Noto Sans JP";
-  src: url("../font/NotoSansJP-VariableFont_wght.subset.woff2") format("woff2");
+  font-family: 'Noto Sans JP';
+  src: url('../font/NotoSansJP-VariableFont_wght.ttf') format('truetype');
   font-weight: 100 900;
   font-style: normal;
   font-display: swap;
 }
 @font-face {
-  font-family: "Space Grotesk";
-  src: url("../font/SpaceGrotesk-VariableFont_wght.ttf") format("truetype");
+  font-family: 'Space Grotesk';
+  src: url('../font/SpaceGrotesk-VariableFont_wght.ttf') format('truetype');
   font-weight: 100 900;
   font-style: normal;
   font-display: swap;
 }
 body {
   font-size: $baseFontSize;
-  font-family: "Noto Sans JP", sans-serif;
+  font-family: 'Noto Sans JP', sans-serif;
   background-color: #0d1b2a;
   color: #e7e7e7;
   letter-spacing: 1px;
@@ -188,7 +188,7 @@ p.sub {
   letter-spacing: 0.12em;
   color: rgba(0, 194, 168);
   text-transform: uppercase;
-  font-family: "Space Grotesk", sans-serif;
+  font-family: 'Space Grotesk', sans-serif;
   margin-bottom: 10px;
 }
 
@@ -214,7 +214,7 @@ main {
     // }
   }
   h1 {
-    font-family: "Space Grotesk", sans-serif;
+    font-family: 'Space Grotesk', sans-serif;
     font-size: $subTitleFontSize;
     font-weight: 700;
     line-height: 1.2;
@@ -255,7 +255,7 @@ main {
       }
       h1 {
         font-size: $topFvFontSize;
-        font-family: "Space Grotesk", sans-serif;
+        font-family: 'Space Grotesk', sans-serif;
         font-weight: 700;
         line-height: 1.1;
         margin-bottom: 20px;
@@ -303,7 +303,7 @@ main {
           border-left-color: darken($subColor, 5%);
         }
         .snum {
-          font-family: "Space Grotesk", sans-serif;
+          font-family: 'Space Grotesk', sans-serif;
           font-size: $subTitleFontSize;
           font-weight: 700;
           .aca {
@@ -444,7 +444,7 @@ main {
           content: counter(number, decimal-leading-zero);
           font-size: 70px;
           color: rgba(121, 121, 121, 0.3);
-          font-family: "Roboto", sans-serif;
+          font-family: 'Roboto', sans-serif;
           line-height: 1;
           z-index: 10;
         }
@@ -534,7 +534,7 @@ main {
               }
               &::before {
                 display: inline-block;
-                content: "";
+                content: '';
                 background-size: contain;
                 background-repeat: no-repeat;
                 width: 18px;
@@ -545,7 +545,7 @@ main {
               }
               &::after {
                 display: inline-block;
-                content: "≫";
+                content: '≫';
                 margin-left: 5px;
                 transition: 0.5s;
               }
@@ -717,7 +717,7 @@ main {
       padding: 0px 0 50px 0;
     }
     .year {
-      font-family: "Space Grotesk", sans-serif;
+      font-family: 'Space Grotesk', sans-serif;
       font-size: 16px;
       color: #8fa3b1;
       font-weight: 500;
@@ -729,7 +729,7 @@ main {
     }
     h2 {
       color: #f2a653;
-      font-family: "Space Grotesk", sans-serif;
+      font-family: 'Space Grotesk', sans-serif;
       font-size: $subTitleFontSize;
       font-weight: 700;
     }
@@ -768,7 +768,7 @@ main {
       margin-top: 10px;
       font-size: $subFontSize;
       line-height: 1.6;
-      font-family: "Space Grotesk", sans-serif;
+      font-family: 'Space Grotesk', sans-serif;
       letter-spacing: 0.05em;
       h3 {
         color: #00c2a8;
@@ -813,7 +813,7 @@ main {
           margin-bottom: 20px;
         }
         h3 {
-          font-family: "Space Grotesk", sans-serif;
+          font-family: 'Space Grotesk', sans-serif;
           font-size: $baseFontSize;
           font-weight: 700;
           color: $subColor;
@@ -861,7 +861,7 @@ main {
         color: #dbdbdb;
       }
       h2 {
-        font-family: "Space Grotesk", sans-serif;
+        font-family: 'Space Grotesk', sans-serif;
         font-size: $subFontSize;
         font-weight: bold;
         color: $subColor;
@@ -922,7 +922,7 @@ main {
           padding: 6px 10px;
           border-radius: 6px;
           &::before {
-            content: "";
+            content: '';
             display: inline-block;
             margin-bottom: 4px;
             line-height: 1;
@@ -937,7 +937,7 @@ main {
           }
         }
         h3 {
-          font-family: "Space Grotesk", sans-serif;
+          font-family: 'Space Grotesk', sans-serif;
           font-size: $subFontSize;
           font-weight: 700;
           margin-bottom: 6px;
@@ -1005,7 +1005,7 @@ main {
     }
     .season {
       min-width: 120px;
-      font-family: "Space Grotesk", sans-serif;
+      font-family: 'Space Grotesk', sans-serif;
       font-size: $subFontSize;
       color: $mainColor;
       padding-top: 2px;
@@ -1029,12 +1029,12 @@ main {
         &.licence {
           &::before {
             display: inline-block;
-            content: "✓";
+            content: '✓';
           }
           &.fail {
             @include badge(5px, $badgeFontSize, rgba(238, 36, 9, 0.12), rgba(236, 6, 6, 1));
             &::before {
-              content: "×";
+              content: '×';
               display: inline-block;
             }
           }
@@ -1080,7 +1080,7 @@ main {
             align-items: center;
             gap: 15px;
             h2 {
-              font-family: "Space Grotesk", sans-serif;
+              font-family: 'Space Grotesk', sans-serif;
               font-size: $subTitleFontSize;
               font-weight: 700;
               color: #f0f4f8;
@@ -1109,7 +1109,7 @@ main {
             }
           }
           &.cursor h2::before {
-            content: "";
+            content: '';
             display: inline-block;
             background-image: url(./assets/ico_cursor.png);
             background-size: cover;
@@ -1120,7 +1120,7 @@ main {
             height: 40px;
           }
           &.chatgpt h2::before {
-            content: "";
+            content: '';
             display: inline-block;
             background-image: url(./assets/ico_chatgpt.png);
             background-size: cover;
@@ -1131,7 +1131,7 @@ main {
             height: 40px;
           }
           &.claude h2::before {
-            content: "";
+            content: '';
             display: inline-block;
             background-image: url(./assets/ico_claude.png);
             background-size: cover;
@@ -1142,7 +1142,7 @@ main {
             height: 40px;
           }
           &.gemini h2::before {
-            content: "";
+            content: '';
             display: inline-block;
             background-image: url(./assets/ico_gemini.png);
             background-size: cover;
